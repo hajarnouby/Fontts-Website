@@ -1,10 +1,13 @@
 import React, { Component } from 'react';
 import Navbar from '../Components/nav';
 import { Helmet } from "react-helmet";
+import './home.css'
 import logo from '../assets/images/logow.svg';
 const Home = () => {
     return ( 
     <>
+    <body>
+        
     <Helmet>
      <title>Fontts </title>
      <meta name="description" content="Find real design jobs faster with Fontts. Get paid securely, showcase your portfolio, and grow through real client work built for designers." />
@@ -21,6 +24,8 @@ const Home = () => {
    
    </Helmet>
         <Navbar />
+        {/* add code here */}
+    </body>
         </>
      );
     }

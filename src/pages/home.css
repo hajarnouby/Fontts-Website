@@ -14,16 +14,22 @@
     --s24: 1.5rem;
     --s16: 1rem;
 }
+*{
+    margin: 0;
+    padding: 0;
+}
 body{
     font-family: "Poppins", sans-serif;
-    padding: 24px 60px;
-    background-color: var(--Navy);
+    background: var(--Navy);
 
 }
 .f2{
     font-family: "Kalam", cursive;
 }
 .page{
+    margin: 0 auto;
+    padding: 0 40px;
+    background-color: #F7F9F8;
     width: 1440px;
 }
 .row{
