@@ -18,6 +18,7 @@
 /* ===== ANIMATED STATS ===== */
 .animated-stats-container {
   width: 100%;
+  margin: 0px 0px 20px 0;
   background: linear-gradient(90deg, var(--Navy) 0%, var(--L-navy) 50%, var(--Navy) 100%);
   border-top: 1px solid rgba(160, 32, 240, 0.2);
   border-bottom: 1px solid rgba(160, 32, 240, 0.2);
@@ -77,6 +78,7 @@
   font-family: "Poppins", sans-serif;
   white-space: nowrap;
 }
+
 
 /* ===== RESPONSIVE ===== */
 @media (max-width: 768px) {
