@@ -1,19 +1,25 @@
 :root{
     --Purple: #A020F0;
-    --White: #F5F5F5 ;
+    --White: #F5F5F5;
     --Navy:  #060010;
     --Raseberry: #FE0149;
     --D-white: #EDEDED;
     --L-navy: #0B071F;
     --Grey: #D9D9D9;
     --D-grey: #616161;
-    /* sizes */
+    --Green: #22C55E;
+    --Yellow: #F59E0B;
+    --stroke-w: rgba(255, 255, 255, 0.1);
+    --stroke-d: rgba(0, 0, 0, 0.25);
+    --fx-w: 0 4px 24px rgba(160, 32, 240, 0.15), inset 0 0 0 1px rgba(255, 255, 255, 0.06);
+    --fx-d: 0 4px 32px rgba(0, 0, 0, 0.5), 0 0 0 1px rgba(0, 0, 0, 0.2);
     --s64: 4rem;
     --s48: 3rem;
     --s32: 2rem;
     --s24: 1.5rem;
     --s16: 1rem;
 }
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
 *{
     margin: 0;
     padding: 0;
@@ -21,7 +27,22 @@
 body{
     font-family: "Poppins", sans-serif;
     background: var(--Navy);
-
+    color: var(--White);
+}
+h1{
+    font-size: var(--s64);
+}
+h2{
+    font-size: var(--s48);
+}
+h3{
+    font-size: var(--s32);
+}
+h4{
+    font-size: var(--s24);
+}
+p{
+    font-size: var(--s16);
 }
 .f2{
     font-family: "Kalam", cursive;
@@ -46,6 +67,15 @@ body{
     align-items: center;
     align-content: center;
 }
+.sb{
+    justify-content: space-between;
+}
+.sa{
+    justify-content: space-around;
+}
+.se{
+    justify-content: space-evenly;
+}
 .s1{
     font-weight: 700;
 }
@@ -58,7 +88,40 @@ body{
 .s4{
     font-weight: 400;
 }
-
+.purp{
+    color: var(--Purple);
+}
+.whit{
+    color: var(--White);
+}
+.navy{
+    color: var(--Navy);
+}
+.rase{
+    color: var(--Raseberry);
+}
+.dwhit{
+    color: var(--D-white);
+}
+.lnavy{
+    color: var(--L-navy);
+}
+.grey{
+    color: var(--Grey);
+}
+.dgrey{
+    color: var(--D-grey);
+}
+.green{
+    color: var(--Green);
+}
+.yellow{
+    color: var(--Yellow);
+}
+a {
+  text-decoration: none;
+  color: inherit;
+}
 
 .home-wrapper {
     background-color: var(--Navy);
@@ -86,8 +149,12 @@ body{
     text-align: center;
 }
 
-.highlight-red { color: var(--Raseberry); }
-.highlight-purple { color: var(--Purple); }
+.highlight-red {
+    color: var(--Raseberry);
+}
+.highlight-purple {
+    color: var(--Purple);
+}
 
 .hero-actions {
     margin-top: 40px;
@@ -103,6 +170,8 @@ body{
     border-radius: 8px;
     padding: 16px 32px;
     cursor: pointer;
+    font-family: "Poppins", sans-serif;
+    font-size: var(--s24);
 }
 
 .btn-secondary {
@@ -112,20 +181,24 @@ body{
     border-radius: 8px;
     padding: 16px 32px;
     cursor: pointer;
+     font-family: "Poppins", sans-serif;
+    font-size: var(--s24);
 }
 
 .hero-gallery {
     display: flex;
-    align-items: flex-end; /* Keeps them aligned at the bottom for the stepped look */
+    align-items: flex-end;
     gap: 20px;
     width: 100%;
     justify-content: center;
+    opacity: 0;
+    transform: translateY(80px);
 }
 
 .gallery-img-wrapper {
     border-radius: 15px;
     overflow: hidden;
-    background-color: var(--L-navy); /* Shows as dark boxes until images load */
+    background-color: var(--L-navy);
     box-shadow: 0 15px 40px rgba(0, 0, 0, 0.4);
     border: none !important;
 }
@@ -137,9 +210,21 @@ body{
     display: block;
 }
 
-.pos-outer { width: 180px; height: 260px; }
-.pos-inner { width: 240px; height: 340px; margin-bottom: 30px; }
-.pos-center { width: 320px; height: 450px; margin-bottom: 60px; z-index: 5; }
+.pos-outer {
+    width: 180px;
+    height: 260px;
+}
+.pos-inner {
+    width: 240px;
+    height: 340px;
+    margin-bottom: 30px;
+}
+.pos-center {
+    width: 320px;
+    height: 450px;
+    margin-bottom: 60px;
+    z-index: 5;
+}
 
 @keyframes fadeInUp {
     from {
@@ -171,9 +256,24 @@ body{
 }
 
 @media (max-width: 768px) {
-    .hero-title { font-size: var(--s32); }
-    .hero-actions { flex-direction: column; width: 100%; }
-    .pos-outer { display: none; }
-    .pos-inner { width: 140px; height: 200px; margin-bottom: 0; }
-    .pos-center { width: 180px; height: 280px; margin-bottom: 0; }
+    .hero-title {
+        font-size: var(--s32);
+    }
+    .hero-actions {
+        flex-direction: column;
+        width: 100%;
+    }
+    .pos-outer {
+        display: none;
+    }
+    .pos-inner {
+        width: 140px;
+        height: 200px;
+        margin-bottom: 0;
+    }
+    .pos-center {
+        width: 180px;
+        height: 280px;
+        margin-bottom: 0;
+    }
 }

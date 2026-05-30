@@ -7,6 +7,7 @@ import Learn from './pages/learn';
 import Family from './pages/family';
 import Appro from './pages/approach';
 import Preloader from './Components/Preloader';
+import Footer from './Components/footer';
 
 const RouteContent = () => {
     const [isLoading, setIsLoading] = useState(false);
@@ -29,9 +30,18 @@ const RouteContent = () => {
                 <Route path="/jobs" element={<Jobs />} />
                 <Route path="/ourapproach" element={<Appro />} />
                 <Route path="/fonttsfamily" element={<Family />} />
+                <Route path="/fonttsfamily/serif" element={<Family />} />
+                <Route path="/fonttsfamily/sans" element={<Family />} />
+                <Route path="/fonttsfamily/display" element={<Family />} />
+                <Route path="/fonttsfamily/mono" element={<Family />} />
                 <Route path="/learn" element={<Learn />} />
+                <Route path="/learn/tutorials" element={<Learn />} />
+                <Route path="/learn/blog" element={<Learn />} />
+                <Route path="/learn/resources" element={<Learn />} />
+                <Route path="/learn/community" element={<Learn />} />
                 <Route path="*" element={<Error />} />
             </Routes>
+            <Footer />
         </>
     );
 };

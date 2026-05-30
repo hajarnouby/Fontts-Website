@@ -1,0 +1,212 @@
+.ft {
+    background-color: var(--Navy);
+    border-top: 1px solid var(--stroke-w);
+    width: 100%;
+}
+
+.ftinner {
+    max-width: 1440px;
+    margin: 0 auto;
+    padding: 80px 120px 40px;
+}
+
+.fttop {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 40px;
+    padding-bottom: 60px;
+    border-bottom: 1px solid var(--stroke-w);
+}
+
+.ftbrand {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    max-width: 220px;
+}
+
+.ftlogo {
+    width: 100%;
+    max-width: 160px;
+    height: auto;
+    display: block;
+}
+
+.fttag {
+    color: var(--D-grey);
+    font-size: var(--s16);
+    line-height: 1.6;
+}
+
+.ftsoc {
+    display: flex;
+    flex-direction: row;
+    gap: 16px;
+}
+
+.ftico {
+    color: var(--D-grey);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: color 0.2s ease;
+}
+
+.ftico:hover {
+    color: var(--White);
+}
+
+.ftcol {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    min-width: 160px;
+}
+
+.ftcolhead {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    cursor: default;
+}
+
+.fthead {
+    color: var(--White);
+    font-size: var(--s16);
+    font-weight: 600;
+    pointer-events: none;
+    user-select: none;
+}
+
+.ftarr {
+    display: none;
+    transition: transform 0.25s ease;
+    color: var(--D-grey);
+    flex-shrink: 0;
+}
+
+.ftarrup {
+    transform: rotate(180deg);
+}
+
+.ftlinks {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.ftlnk {
+    color: var(--D-grey);
+    font-size: var(--s16);
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.ftlnk:hover {
+    color: var(--White);
+}
+
+.ftbot {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-top: 32px;
+}
+
+.ftcopy {
+    color: var(--D-grey);
+    font-size: var(--s16);
+}
+
+.ftlang {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.ftlsep {
+    color: var(--D-grey);
+    font-size: var(--s16);
+}
+
+.ftlbtn {
+    background: transparent;
+    border: none;
+    color: var(--D-grey);
+    font-size: var(--s16);
+    font-family: "Poppins", sans-serif;
+    font-weight: 500;
+    cursor: pointer;
+    padding: 0;
+    transition: color 0.2s ease;
+}
+
+.ftlbtn:hover {
+    color: var(--White);
+}
+
+.ftlact {
+    color: var(--White);
+    font-weight: 600;
+}
+
+@media (max-width: 900px) {
+    .ftinner {
+        padding: 48px 24px 32px;
+    }
+
+    .fttop {
+        flex-direction: column;
+        gap: 0;
+        padding-bottom: 0;
+        border-bottom: none;
+    }
+
+    .ftbrand {
+        max-width: 100%;
+        padding-bottom: 32px;
+        border-bottom: 1px solid var(--stroke-w);
+        margin-bottom: 8px;
+    }
+
+    .ftlogo {
+        max-width: 120px;
+    }
+
+    .ftcol {
+        gap: 0;
+        min-width: unset;
+        border-bottom: 1px solid var(--stroke-w);
+    }
+
+    .ftcolhead {
+        cursor: pointer;
+        padding: 18px 0;
+    }
+
+    .fthead {
+        pointer-events: auto;
+    }
+
+    .ftarr {
+        display: block;
+    }
+
+    .ftlinks {
+        display: none;
+        gap: 14px;
+        padding-bottom: 18px;
+    }
+
+    .ftopen {
+        display: flex;
+    }
+
+    .ftbot {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 16px;
+        padding-top: 24px;
+    }
+}
