@@ -1,0 +1,28 @@
+.cbtn {
+    border-radius: 999px;
+    padding: 12px 28px;
+    font-size: var(--s16);
+    font-weight: 600;
+    font-family: "Poppins", sans-serif;
+    cursor: pointer;
+    transition: opacity 0.2s ease, transform 0.15s ease;
+    white-space: nowrap;
+}
+
+.cbtn:hover {
+    opacity: 0.85;
+    transform: translateY(-1px);
+}
+
+.cbtnpri {
+    background: radial-gradient(50% 50% at 50% 50%, #A020F0 0%, #9826E0 100%);
+    color: var(--White);
+    border: none;
+    box-shadow: 0 2px 20px rgba(160, 32, 240, 0.3);
+}
+
+.cbtnout {
+    background: transparent;
+    color: var(--White);
+    border: 1.6px solid var(--White);
+}

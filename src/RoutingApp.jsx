@@ -8,6 +8,8 @@ import Family from './pages/family';
 import Appro from './pages/approach';
 import Preloader from './Components/Preloader';
 import Footer from './Components/footer';
+import Portfolio from './pages/portfolio';
+import Messages from './pages/messages';
 
 const RouteContent = () => {
     const [isLoading, setIsLoading] = useState(false);
@@ -39,9 +41,11 @@ const RouteContent = () => {
                 <Route path="/learn/blog" element={<Learn />} />
                 <Route path="/learn/resources" element={<Learn />} />
                 <Route path="/learn/community" element={<Learn />} />
+                <Route path="/portfolio" element={<Portfolio />} />
+                <Route path="/messages" element={<Messages />} />
                 <Route path="*" element={<Error />} />
             </Routes>
-            <Footer />
+            {location.pathname !== '/portfolio' && location.pathname !== '/messages' && <Footer />}
         </>
     );
 };

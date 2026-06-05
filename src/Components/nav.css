@@ -5,9 +5,13 @@
   align-items: center;
   justify-content: space-between;
   font-family: "Poppins", sans-serif;
-  position: sticky;
+  position: fixed;
   top: 0;
-  z-index: 100;
+  left: 0;
+  right: 0;
+  z-index: 200;
+  border-bottom: var(--stroke-d);
+  border-bottom: 2px solid var(--L-navy);
 }
 
 .nav-l {

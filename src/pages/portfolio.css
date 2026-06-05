@@ -1,0 +1,491 @@
+@keyframes fadeup {
+    from { opacity: 0; transform: translateY(40px); }
+    to   { opacity: 1; transform: translateY(0); }
+}
+
+.portwrap {
+    background: var(--Navy);
+    min-height: 100vh;
+    padding-top: 70px;
+    position: relative;
+}
+
+.portsubnav  { animation: fadeup 0.5s ease both; }
+.portgrid    { animation: fadeup 0.6s ease 0.1s both; }
+.porthero    { animation: fadeup 0.5s ease 0.15s both; }
+.portcard    { animation: fadeup 0.5s ease 0.2s both; }
+.portprofile { animation: fadeup 0.5s ease 0.15s both; }
+.portcurrent { animation: fadeup 0.5s ease 0.25s both; }
+.portexp     { animation: fadeup 0.5s ease 0.35s both; }
+
+/* ── sub nav ── */
+.portsubnav {
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 60px;
+    max-width: 1440px;
+    margin: 0 auto;
+}
+
+.portabs {
+    align-items: center;
+}
+
+.porttab {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 24px;
+    height: 61px;
+    cursor: pointer;
+    transition: color 0.2s ease;
+}
+
+.porttab p {
+    font-size: 16px;
+    font-weight: 500;
+    color: var(--D-grey);
+    white-space: nowrap;
+}
+
+.porttabact p {
+    color: var(--Purple);
+    font-weight: 600;
+}
+
+.porttaball {
+    width: 8px;
+    height: 8px;
+    border-radius: 999px;
+    background: var(--Purple);
+    flex-shrink: 0;
+}
+
+.portclientbtn {
+    align-items: center;
+    gap: 8px;
+    border: 1px solid var(--White);
+    border-radius: 45px;
+    padding: 10px 15px;
+    cursor: pointer;
+    transition: opacity 0.2s ease;
+}
+
+.portclientbtn:hover {
+    opacity: 0.8;
+}
+
+.portclientbtn p {
+    color: var(--White);
+    font-size: 15px;
+    font-weight: 500;
+    white-space: nowrap;
+}
+
+/* ── divider ── */
+.portdivider {
+    width: 100%;
+    height: 1px;
+    background: rgba(245, 245, 245, 0.08);
+    margin: 4px 0;
+}
+
+/* ── main grid ── */
+.portgrid {
+    display: flex;
+    flex-direction: row;
+    gap: 24px;
+    padding: 24px 60px 60px;
+    max-width: 1440px;
+    margin: 0 auto;
+    align-items: flex-start;
+}
+
+/* ── left column ── */
+.portleft {
+    flex: 0 0 calc(47% - 12px);
+    gap: 16px;
+}
+
+/* hero bio */
+.porthero {
+    background: var(--L-navy);
+    border: 1px solid rgba(245, 245, 245, 0.05);
+    border-radius: 10px;
+    padding: 24px;
+    gap: 12px;
+    box-shadow: var(--fx-d);
+}
+
+.portheroags {
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.portheroles {
+    gap: 0;
+    align-items: center;
+}
+
+.portherole {
+    color: var(--White);
+    font-size: 14px;
+    font-weight: 500;
+    padding: 4px 10px;
+}
+
+.portheroles .portherole:first-child {
+    border-right: 1px solid rgba(245, 245, 245, 0.05);
+    padding-left: 0;
+}
+
+.portheroname {
+    color: var(--White);
+    font-size: 48px;
+    line-height: 1.1;
+}
+
+.portdesc {
+    color: var(--White);
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+/* cards */
+.portcard {
+    background: var(--L-navy);
+    border: 1px solid rgba(245, 245, 245, 0.05);
+    border-radius: 10px;
+    padding: 24px;
+    gap: 20px;
+    align-items: center;
+    box-shadow: var(--fx-d);
+}
+
+.portpurple {
+    background: var(--Purple);
+    gap: 16px;
+}
+
+.portcardhead {
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+}
+
+.portcardtit {
+    align-items: center;
+    gap: 8px;
+}
+
+.portcardtit h3 {
+    color: var(--White);
+    font-size: 24px;
+}
+
+.portarrow {
+    width: 24px;
+    height: 24px;
+    object-fit: contain;
+}
+
+.portfilter {
+    align-items: center;
+    gap: 8px;
+    background: var(--Navy);
+    border-radius: 10px;
+    padding: 10px 16px;
+    cursor: pointer;
+}
+
+.portfilter p {
+    color: var(--White);
+    font-size: 16px;
+}
+
+.portimgs {
+    position: relative;
+    width: 100%;
+    height: 200px;
+}
+
+.portpimg {
+    position: absolute;
+    width: 204px;
+    height: 145px;
+    object-fit: cover;
+    border-radius: 10px;
+    box-shadow: var(--fx-d);
+}
+
+.portpimg1 {
+    left: 18%;
+    top: 0;
+    transform: rotate(-19.74deg);
+}
+
+.portpimg2 {
+    left: 28%;
+    top: 20px;
+}
+
+.portpimg3 {
+    left: 45%;
+    top: -10px;
+    transform: rotate(21.93deg);
+}
+
+.portvec {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 344px;
+    pointer-events: none;
+    opacity: 0.6;
+}
+
+.porttools {
+    gap: 20px;
+    align-items: center;
+}
+
+.porttool {
+    width: 42px;
+    height: 42px;
+    object-fit: contain;
+}
+
+/* ── right column ── */
+.portright {
+    flex: 0 0 calc(53% - 12px);
+    gap: 16px;
+    min-width: 0;
+}
+
+.portprofile {
+    background: var(--L-navy);
+    border: 1px solid rgba(245, 245, 245, 0.05);
+    border-radius: 10px;
+    padding: 24px;
+    gap: 16px;
+    box-shadow: var(--fx-d);
+}
+
+.portavt {
+    width: 194px;
+    height: 194px;
+    border-radius: 999px;
+    overflow: hidden;
+}
+
+.portavt img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.portstats {
+    gap: 24px;
+}
+
+.portrating {
+    gap: 8px;
+    background: rgba(28, 236, 91, 0.15);
+    border: 0.8px solid rgba(28, 236, 91, 0.4);
+    border-radius: 53px;
+    padding: 5px 22px;
+}
+
+.portstarico {
+    width: 20px;
+    height: 20px;
+}
+
+.portstdiv {
+    width: 1px;
+    height: 34px;
+    background: rgba(245, 245, 245, 0.1);
+}
+
+.portprojects {
+    gap: 4px;
+}
+
+.portprojnum {
+    font-size: 24px;
+}
+
+.portcurrent {
+    background: var(--L-navy);
+    border: 1px solid rgba(245, 245, 245, 0.05);
+    border-radius: 10px;
+    padding: 24px;
+    gap: 12px;
+    box-shadow: var(--fx-d);
+}
+
+.portcurrenthead {
+    align-items: center;
+    justify-content: space-between;
+}
+
+.portcurrenthead h3 {
+    color: var(--White);
+    font-size: 32px;
+}
+
+.portbullets {
+    padding-left: 20px;
+    gap: 10px;
+}
+
+.portbullets li p {
+    color: var(--White);
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+.portexp {
+    background: var(--L-navy);
+    border: 1px solid rgba(245, 245, 245, 0.05);
+    border-radius: 10px;
+    padding: 24px;
+    gap: 12px;
+    box-shadow: var(--fx-d);
+}
+
+.portexp h3 {
+    color: var(--White);
+    font-size: 32px;
+}
+
+.portexpitem {
+    gap: 12px;
+}
+
+.portexprow {
+    align-items: center;
+    justify-content: space-between;
+}
+
+.portexprole {
+    color: var(--White);
+    font-size: 24px;
+}
+
+.portexpco {
+    color: var(--White);
+    font-size: 16px;
+    opacity: 0.7;
+}
+
+.portexpdiv {
+    width: 100%;
+    height: 1px;
+    background: rgba(245, 245, 245, 0.08);
+}
+
+/* ── help btn ── */
+.porthelp {
+    position: fixed;
+    bottom: 40px;
+    right: 40px;
+    width: 32px;
+    height: 32px;
+    cursor: pointer;
+    z-index: 10;
+}
+
+.porthelp img {
+    width: 100%;
+    height: 100%;
+}
+
+/* ── responsive ── */
+@media (max-width: 1000px) {
+    .portgrid {
+        flex-direction: column;
+        padding: 24px;
+    }
+
+    .portleft {
+        flex: unset;
+        width: 100%;
+    }
+
+    .portright {
+        flex: unset;
+        width: 100%;
+    }
+
+    .portsubnav {
+        padding: 0 16px;
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+
+    .portabs {
+        flex-wrap: wrap;
+    }
+
+    .portclientbtn {
+        align-self: flex-start;
+        margin: 0 16px 8px;
+    }
+
+    .portheroname {
+        font-size: 32px;
+    }
+
+    .portprofile {
+        flex-direction: row;
+        align-items: center;
+        gap: 24px;
+        flex-wrap: wrap;
+    }
+
+    .portavt {
+        width: 100px;
+        height: 100px;
+    }
+
+    .portimgs {
+        height: 160px;
+    }
+
+    .portpimg {
+        width: 140px;
+        height: 100px;
+    }
+}
+
+@media (max-width: 600px) {
+    .portsubnav {
+        padding: 0 12px;
+    }
+
+    .portgrid {
+        padding: 16px;
+    }
+
+    .portheroname {
+        font-size: 24px;
+    }
+
+    .portcurrenthead {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 8px;
+    }
+
+    .portexprow {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 8px;
+    }
+
+    .porthelp {
+        bottom: 16px;
+        right: 16px;
+    }
+}
